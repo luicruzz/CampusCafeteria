@@ -1,0 +1,7 @@
+.DS_Store
+build/
+tests/tmp/
+*.o
+*.out
+*.exe
+cafeteria
